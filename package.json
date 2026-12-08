@@ -1,0 +1,20 @@
+{
+  "name": "projeto-qa-lead-jr",
+  "version": "1.0.0",
+  "description": "Projeto Marco VA02 - Automação E2E com Cypress no portal CBV e-Volleyball (Vôlei de Praia)",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alvinopf/projeto-qa-lead-jr.git"
+  },
+  "author": "Alvino Pedrosa Ferreira, Daniela Carvalho Melo Pedrosa Ferreira",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "16.2.0"
+  }
+}

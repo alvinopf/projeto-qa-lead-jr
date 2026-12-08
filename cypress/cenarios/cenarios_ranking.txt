@@ -1,0 +1,29 @@
+CENÁRIOS DE TESTE — RANKING (Alvino)
+
+Pré-condição: acessar o portal público da CBV com conexão à internet.
+Cada cenário corresponde a um bloco it, com o mesmo CT no código.
+
+CT01 — Ranking individual
+- Ação: abrir o ranking na categoria adulta masculina.
+- Esperado: tabela com Rnk, Registro, Atleta, Pts e Federação; primeiro atleta em 1º.
+
+CT02 — Ranking de duplas
+- Ação: selecionar Duplas em Visualização.
+- Esperado: tabela de duplas visível com Rkn, Atleta / Federação, Registro e Pts; primeira dupla em 1º.
+
+CT03 — Ranking por Federação
+- Ação: escolher Sub-19 Masculino e selecionar Federação em Visualização.
+- Esperado: tabela por Federação visível com Rnk, Federação, Sigla e Pts; primeira posição em 1º.
+- Observação: a categoria adulta não oferece essa visualização.
+
+CT04 — Histórico do atleta
+- Ação: clicar na primeira linha do ranking individual e clicar novamente.
+- Esperado: exibir histórico com Etapa, Pts e Data; segundo clique recolhe o histórico.
+
+CT05 — Ranking feminino
+- Ação: escolher a primeira categoria Feminino no cabeçalho (Adulto).
+- Esperado: título Ranking da Temporada Feminino e linhas na tabela.
+
+CT06 — Troca de categoria
+- Ação: escolher a segunda categoria Masculino no cabeçalho (Sub-21).
+- Esperado: título masculino com SUB-21 e linhas na tabela.

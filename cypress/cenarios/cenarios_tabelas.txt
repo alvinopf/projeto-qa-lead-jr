@@ -1,0 +1,28 @@
+CENÁRIOS DE TESTE — TABELAS DE JOGOS (Daniela)
+
+Pré-condição: acessar o portal público da CBV com conexão à internet.
+Os dados são reais. As estatísticas dependem de jogos que as disponibilizem.
+
+CT07 — Acesso pelo menu
+- Ação: abrir a página inicial e clicar em Tabelas.
+- Esperado: rota de tabelas, título, filtros Temporada e Etapa e estrutura de jogos.
+
+CT08 — Troca de etapa
+- Ação: escolher a segunda opção do filtro Etapa.
+- Esperado: página exibe o nome da etapa escolhida.
+
+CT09 — Troca de fase
+- Ação: clicar em um controle de navegação de fase disponível.
+- Esperado: nome da fase muda e a estrutura de jogos continua presente.
+
+CT10 — Abas das estatísticas
+- Ação: abrir Estatística de um jogo disponível; clicar em Atleta e depois Jogo.
+- Esperado: modal aberto e cada botão recebe a indicação de aba selecionada.
+
+CT11 — Fundamentos das estatísticas
+- Ação: abrir Estatística, selecionar Atleta e percorrer Pontuação, Ataque, Bloqueio, Saque, Recepção e Defesa; selecionar Totais.
+- Esperado: cada fundamento recebe a indicação de selecionado e Totais fica ativo.
+
+CT12 — Tabelas femininas
+- Ação: escolher a primeira categoria Feminino no cabeçalho (Adulto).
+- Esperado: título Tabelas - Feminino e estrutura de jogos presente.
